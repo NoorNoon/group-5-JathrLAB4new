@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
+import com.example.labnoori.navigation.CourseApp
 import com.example.labnoori.ui.theme.LabNooriTheme
 
 class MainActivity : ComponentActivity() {
@@ -20,7 +21,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             LabNooriTheme {
                 var selectedTab by remember { mutableStateOf(0) }
-                val tabs = listOf("Lab 1", "Lab 2", "Lab 3")
+                val tabs = listOf("Lab 1", "Lab 2", "Lab 3", "Lab 4", "Lab 5", "Study Planner", "Lecture 8")
 
                 Scaffold(
                     modifier = Modifier.fillMaxSize(),
@@ -46,6 +47,10 @@ class MainActivity : ComponentActivity() {
                             0 -> Lab1Screen(modifier = Modifier.fillMaxSize())
                             1 -> TaskTrackerScreen(modifier = Modifier.fillMaxSize())
                             2 -> ProfileScreen(modifier = Modifier.fillMaxSize())
+                            3 -> AttendanceRoute(modifier = Modifier.fillMaxSize())
+                            4 -> CourseApp(modifier = Modifier.fillMaxSize())
+                            5 -> StudyPlannerApp(modifier = Modifier.fillMaxSize())
+                            6 -> TodayRoute(modifier = Modifier.fillMaxSize())
                         }
                     }
                 }
