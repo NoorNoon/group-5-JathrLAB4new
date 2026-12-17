@@ -1,4 +1,4 @@
-
+// CSC 402 - Lab 3: Material 3 Profile Screen
 package com.example.labnoori
 
 import androidx.compose.foundation.layout.*

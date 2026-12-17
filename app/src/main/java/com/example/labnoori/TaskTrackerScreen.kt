@@ -1,4 +1,4 @@
-
+// CSC 402 - Lab 2: State List & Task Tracker
 package com.example.labnoori
 
 import androidx.compose.foundation.background

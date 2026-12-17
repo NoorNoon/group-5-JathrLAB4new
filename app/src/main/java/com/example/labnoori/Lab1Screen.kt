@@ -1,3 +1,4 @@
+// CSC 402 - Lab 1: Introduction & String Resources
 package com.example.labnoori
 
 import androidx.compose.foundation.layout.*
